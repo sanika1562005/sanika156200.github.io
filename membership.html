@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Membership & Registration | Sanjay Health Club</title>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="logo">Sanjay <span>Health Club</span></a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="trainers.html">Trainers</a></li>
+                <li><a href="membership.html">Membership</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="login.html" class="btn btn-outline" style="padding: 6px 15px; margin-left: 10px;">Login</a></li>
+            </ul>
+            <div class="mobile-menu-btn"><i class="fas fa-bars"></i></div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <header class="hero" style="min-height: 50vh; background-image: url('https://images.unsplash.com/photo-1574680096145-d05b474e2155?auto=format&fit=crop&q=80&w=1920'); align-items: flex-end; padding-bottom: 50px;">
+        <div class="container">
+            <h1>Join Our <span>Community</span></h1>
+            <p>Select a membership plan that fits your goals and get started today.</p>
+        </div>
+    </header>
+
+    <!-- Pricing Plans -->
+    <section class="section" style="background: var(--bg-dark);">
+        <div class="container">
+            <h2 class="section-title text-center">Membership Plans</h2>
+            <div class="grid-3">
+                <div class="card pricing-card animate-on-scroll">
+                    <h3>Basic</h3>
+                    <div class="price">₹1500<span>/mo</span></div>
+                    <ul>
+                        <li>Access to Gym Floor</li>
+                        <li>Standard Equipment</li>
+                        <li>Locker Facility</li>
+                        <li>Open Hours Access</li>
+                    </ul>
+                    <a href="#registration" class="btn btn-outline">Choose Plan</a>
+                </div>
+                <!-- Premium is highlighted -->
+                <div class="card pricing-card premium animate-on-scroll" style="transition-delay: 0.2s;">
+                    <h3>Premium</h3>
+                    <div class="price">₹3500<span>/mo</span></div>
+                    <ul>
+                        <li>Everything in Basic & Standard</li>
+                        <li>1-on-1 Personal Training (2 Sessions/wk)</li>
+                        <li>Custom Diet & Nutrition Plan</li>
+                        <li>Full Spa & Sauna Access</li>
+                    </ul>
+                    <a href="#registration" class="btn">Choose Premium</a>
+                </div>
+                <div class="card pricing-card animate-on-scroll" style="transition-delay: 0.4s;">
+                    <h3>Standard</h3>
+                    <div class="price">₹2500<span>/mo</span></div>
+                    <ul>
+                        <li>Everything in Basic</li>
+                        <li>Access to Group Classes (Yoga, Zumba)</li>
+                        <li>1 Monthly Body Assessment</li>
+                        <li>Weekend Support</li>
+                    </ul>
+                    <a href="#registration" class="btn btn-outline">Choose Plan</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Registration Form -->
+    <section class="section" id="registration">
+        <div class="container">
+            <h2 class="section-title text-center">Registration Form</h2>
+            <div class="form-container animate-on-scroll">
+                <form id="membershipForm">
+                    <div class="form-group">
+                        <label for="fullName">Full Name</label>
+                        <input type="text" id="fullName" placeholder="Enter your full name" required>
+                        <span class="form-error"></span>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" placeholder="example@domain.com" required>
+                        <span class="form-error"></span>
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">Phone Number</label>
+                        <input type="text" id="phone" placeholder="+91 XXXXX XXXXX" required>
+                        <span class="form-error"></span>
+                    </div>
+                    <div class="form-group">
+                        <label for="plan">Select Plan</label>
+                        <select id="plan" required>
+                            <option value="">-- Choose a Plan --</option>
+                            <option value="basic">Basic Plan (₹1500/mo)</option>
+                            <option value="standard">Standard Plan (₹2500/mo)</option>
+                            <option value="premium">Premium Plan (₹3500/mo)</option>
+                        </select>
+                        <span class="form-error"></span>
+                    </div>
+                    <div class="form-group">
+                        <label for="password">Create Password</label>
+                        <input type="password" id="password" placeholder="Create a password for your account" required>
+                        <span class="form-error"></span>
+                    </div>
+                    <div class="form-group">
+                        <label for="confirmPassword">Confirm Password</label>
+                        <input type="password" id="confirmPassword" placeholder="Confirm your password" required>
+                        <span class="form-error"></span>
+                    </div>
+                    <button type="submit" class="btn" style="width: 100%;">Register Now</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container text-center">
+            <p>&copy; 2026 Sanjay Health Club. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

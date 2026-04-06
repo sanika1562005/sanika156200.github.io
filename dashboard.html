@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Member Dashboard | Sanjay Health Club</title>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation (Simplified for Dashboard) -->
+    <nav class="navbar scrolled" style="background: var(--bg-darker);">
+        <div class="container">
+            <a href="index.html" class="logo">Sanjay <span>Dashboard</span></a>
+            <ul class="nav-links">
+                <li><a href="index.html">Main Website</a></li>
+                <li><a href="#" id="logoutBtn" class="btn btn-outline" style="padding: 6px 15px;">Logout</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Dashboard Content -->
+    <section class="section" style="padding-top: 120px; min-height: calc(100vh - 80px);">
+        <div class="container">
+            <div class="dashboard-header animate-on-scroll visible">
+                <div>
+                    <h2>Welcome back, <span id="dashboardUser" style="color: var(--primary-color);">Member</span>!</h2>
+                    <p>Here is an overview of your fitness journey.</p>
+                </div>
+                <div>
+                    <span style="background: var(--bg-card); padding: 10px 20px; border-radius: 20px; border: 1px solid var(--primary-color); font-weight: 500;">
+                        Premium Plan Active
+                    </span>
+                </div>
+            </div>
+
+            <!-- Stats Overview -->
+            <div class="dashboard-stats animate-on-scroll visible">
+                <div class="stat-card">
+                    <h4><i class="fas fa-calendar-check"></i> Workouts</h4>
+                    <p>24</p>
+                </div>
+                <div class="stat-card">
+                    <h4><i class="fas fa-fire-alt"></i> Calories Burned</h4>
+                    <p>12,450</p>
+                </div>
+                <div class="stat-card">
+                    <h4><i class="fas fa-weight"></i> Current Weight</h4>
+                    <p>75 kg</p>
+                </div>
+                <div class="stat-card">
+                    <h4><i class="fas fa-bullseye"></i> Goal Reached</h4>
+                    <p>65%</p>
+                </div>
+            </div>
+
+            <div class="grid-2">
+                <!-- Upcoming Sessions -->
+                <div class="card animate-on-scroll visible">
+                    <h3 style="border-bottom: 1px solid var(--border-color); padding-bottom: 10px; margin-bottom: 20px;"><i class="fas fa-clock" style="color:var(--primary-color); font-size: 1.2rem;"></i> Upcoming Sessions</h3>
+                    <ul style="list-style: none;">
+                        <li style="margin-bottom: 15px; background: var(--bg-darker); padding: 15px; border-radius: 8px;">
+                            <strong style="color: #fff;">Personal Training (Leg Day)</strong><br>
+                            Tomorrow at 07:00 AM with Rahul
+                        </li>
+                        <li style="margin-bottom: 15px; background: var(--bg-darker); padding: 15px; border-radius: 8px;">
+                            <strong style="color: #fff;">Advanced Yoga Class</strong><br>
+                            Friday at 06:00 PM with Priya
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Diet Plan -->
+                <div class="card animate-on-scroll visible">
+                    <h3 style="border-bottom: 1px solid var(--border-color); padding-bottom: 10px; margin-bottom: 20px;"><i class="fas fa-apple-alt" style="color:var(--primary-color); font-size: 1.2rem;"></i> Today's Nutrition</h3>
+                    <div style="background: var(--bg-darker); padding: 20px; border-radius: 8px;">
+                        <p><strong>Breakfast:</strong> Oats with Almond Milk & Protein Shake</p>
+                        <hr style="border:0; border-top: 1px solid var(--border-color); margin: 10px 0;">
+                        <p><strong>Lunch:</strong> Grilled Chicken Breast with Quinoa & Steamed Broccoli</p>
+                        <hr style="border:0; border-top: 1px solid var(--border-color); margin: 10px 0;">
+                        <p><strong>Dinner:</strong> Baked Fish with Mixed Salad</p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer style="padding: 20px 0; background: #000; border-top: 1px solid var(--border-color);">
+        <div class="container text-center">
+            <p>&copy; 2026 Sanjay Health Club. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
